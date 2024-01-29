@@ -15,11 +15,11 @@
     }
   },
   "scripts": {
-    "dev": "vite --config vite.config.project.ts",
+    "dev": "node init && vite --config vite.config.project.ts",
     "cz": "git-cz",
     "precommit": "lint-staged",
-    "build": "vue-tsc && vite build --config vite.config.project.ts",
-    "build:lib": "vue-tsc && vite build --config vite.config.lib.ts",
+    "build": "node init && vue-tsc && vite build --config vite.config.project.ts",
+    "build:lib": "node init && vue-tsc && vite build --config vite.config.lib.ts",
     "preview": "vite preview",
     "lint": "eslint --cache --fix",
     "prepublishOnly": "npm run lint && npm run build:lib",
